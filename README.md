@@ -1,5 +1,5 @@
-## Hi there 👋
-
+Hi,  I'm Talada Carrington👋
+Currently Working on Data Analytics Certification 
 <!--
 **carrington51-ux/carrington51-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
